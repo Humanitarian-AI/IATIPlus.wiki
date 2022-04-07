@@ -1,1 +1,1 @@
-IATI is an XML Standard and technical publishing framework managed by the International Aid Transparency Initiative created by the humanitarian and development communities for organizations and donors to use to principally report aid activities, transactions and results.
+**IATI** is an XML Standard and technical publishing framework managed by the **International Aid Transparency Initiative** created by the humanitarian and development communities for organizations and donors to use to principally report aid activities, transactions and results.
